@@ -1,0 +1,8 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum ProgramNameEnum {
+
+    GIFT_CARD, PARTNER, LIMIT_PROGRAM, PPI, TRAVEL_CARD,KYC,RECHARGE_BILL_PAYMENTS, AMIGO, SELLER_AGGREGATOR,CC_COLLECTION,WEB_SDK, PARTNER_REFURBISH
+   
+
+}

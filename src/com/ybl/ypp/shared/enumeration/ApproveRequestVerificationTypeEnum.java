@@ -1,0 +1,5 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum ApproveRequestVerificationTypeEnum {
+	RC_VERIFICATION_STATUS, VEHICLE_VERIFICATION_STATUS, FORCE_CLOSE_FASTAG, RE_UPLOAD_RC_IMAGES, RE_UPLOAD_VEHICLE_IMAGES,FASTAG_MIGRATION;
+}

@@ -1,0 +1,5 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum EarliestEligibleIdTrackerCategoryEnum {
+	SELLER_SETTLEMENT_RECORDS,PARTNER_TRANSACTIONS_RECORDS,LIMIT_RECON_TRANSACTIONS_RECORDS,GEFU,DYNAMIC_VPA_INWARD_REQ_AUTH
+}

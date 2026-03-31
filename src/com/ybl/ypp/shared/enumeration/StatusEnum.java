@@ -1,0 +1,7 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum StatusEnum {
+    
+    ACTIVE, INACTIVE, USED,PENDING,FAILURE,IN_PROCESS,APPROVED,REJECTED, REVOKED,PAUSED,SUCCESS,FAIL,BLOCKED,CLOSED
+
+}

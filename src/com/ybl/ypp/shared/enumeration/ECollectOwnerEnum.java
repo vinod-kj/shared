@@ -1,0 +1,7 @@
+
+package com.ybl.ypp.shared.enumeration;
+
+public enum ECollectOwnerEnum {
+
+	PARTNER, PARTNER_CLIENT, PARTNER_CLIENT_REMITTER, UPI_TPT_USER, PARTNER_CONSUMER,PARTNER_SELLER,PARTNER_SELLER_REMITTER;
+}

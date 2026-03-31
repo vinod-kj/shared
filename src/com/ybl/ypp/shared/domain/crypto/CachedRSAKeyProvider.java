@@ -1,0 +1,25 @@
+package com.ybl.ypp.shared.domain.crypto;
+
+import org.springframework.cache.annotation.Cacheable;
+import org.springframework.stereotype.Component;
+import lombok.AllArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import com.ybl.ypp.config.SecretManagerClient;
+
+@Component
+@Slf4j @AllArgsConstructor
+public class CachedRSAKeyProvider {
+  private final SecretManagerClient secretManagerClient;
+
+  @Cacheable(value = "dataEncryptionKeys", key = "'ypp.data.encryption.rsa.pub.key'")
+  public String getRsaPublicKey() {
+      // return secretManagerClient.getValue("ypp.data.encryption.rsa.pub.key");
+	  return "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxUWh5j8lnc2IHLcGG0zlZm7MjtzHwBQ8QN3CXm/6WHFYt1roC3QKZkUYAQDKYepl/qrIaGJy/UzKwkX/9DqB3LnvHJsvoPZZrOfTFCMi+KySEJAuhSY296VQGlBULkHcNWmyDDQjp2UUikaVvszqEavKCT6VVB7kj4HLBcYJ7S68f2aHGjEECSDh41H+rWOIrOZCG7bJOShQGQgt/WKfaUUOJCHgKnTqSxU43D/GrlvCgF57VUKIMa7Ng6wIsLkkJoOWDKnR1uEqGWDAIrc6WLekms0UzMYTm5Zf1g2yb+uV64DztVDRyy9uhvgizAZ+fpr+J/oWw8EStEIzgG1/AQIDAQAB";
+  }
+
+  @Cacheable(value = "dataEncryptionKeys", key = "'ypp.data.encryption.rsa.priv.key'")
+  public String getRsaPrivateKey() {
+      // return secretManagerClient.getValue("ypp.data.encryption.rsa.priv.key");
+	  return "MIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQDFRaHmPyWdzYgctwYbTOVmbsyO3MfAFDxA3cJeb/pYcVi3WugLdApmRRgBAMph6mX+qshoYnL9TMrCRf/0OoHcue8cmy+g9lms59MUIyL4rJIQkC6FJjb3pVAaUFQuQdw1abIMNCOnZRSKRpW+zOoRq8oJPpVUHuSPgcsFxgntLrx/ZocaMQQJIOHjUf6tY4is5kIbtsk5KFAZCC39Yp9pRQ4kIeAqdOpLFTjcP8auW8KAXntVQogxrs2DrAiwuSQmg5YMqdHW4SoZYMAitzpYt6SazRTMxhObll/WDbJv65XrgPO1UNHLL26G+CLMBn5+mv4n+hbDwRK0QjOAbX8BAgMBAAECggEAFybuctLLa+NAy7nxNggGzkhHqqafrNvTHHvKQYIb3ABlfJNnM1zpkYofYJLCrc4wLTzG63VOcIrwKu/DM9sf/ZM2zGEsLFRtPt0wSSc8hfne5KG/S/IptlPI/GWcE5e4K+6dLlB6NL2otPfGwE9VU0CZpA8bwHUltu/xL1rINHU4QXZxoFLJ2TXaXPYOxW9csjj+SYvQFlkjuqhGk29OkvUZFjkZwl5v5sthihRabAZwB7eGX7e4Vd0FDEFdkHmYrTlr9CMUj8DS3/GNdeOuNMmWArpaVxt/SjzpBZXfnTAVXuN46kcPGjbiAVTPyVF+i5sfa+/HTBNA7Pd/sRkBLwKBgQD2idYrmVzaehb7r6cOS9UybmsCLpchA145exgzkFa3ajNqnbcMMNM4DGWR0S9Xj5o/ZBjAzZt5sVCrzPwyNuFvVeD0eG9KctW5X3/3NikhodYRi4mQRNgkrxpqWFbUZIU60qsikS9/9A0wHtBf1IstRrjuclW5tsbuajCzgawgfwKBgQDM18S+IUZRqldQbqpVB9X97GoohtLRU5ZUduVNmCtPFUvqrKuhr02Ucsx3BDYcZedv1YsJ2mAk9wt5n3D0YvAuZ9KA6MjCX+vd3tM93ha0mUQIo8d8B0LGviWc6D3by70S9LpU0aeOVzWKeBqtYMgGC0+UbO12gDPwQog7y0agfwKBgFK/rvgRUL4wDnjJ20uMHnH/58DivG0jQUQP0e60urZzWfCmISNhW/PLDWhlCvvbwk0WnsxP9qhg4I/ZjKiaDQ6eh5PmvIwDgULoD/582k9kj4JyEGkxAk9Fypr5LaO6XZGB1lkS3BuZYbfOD+iqYVCAFWBLVgSwmZK6Z8BIfOqnAoGAPzvwYR0WfwlNkOfIrx0PIybDEqWkGLhr9MELQivSWsRhPh11kiDymvvhQHBNX/DZQ/2wwSbnfSHCKhZdISQVrs2f/uldaBuCTWiG31davP9/MAeXAiOfqohyRgCvb9VyFZL0nlBmIButzIQNAC6bMLp3I4OIvocPAYEYWxUCRXMCgYA3cTCAP/YtchECfJhV9jBAy5b8jAWvtiNBWJTTHSXS6rAQXTs/wt79UFDX2IQ0aHrEtF7qck8p40Trw8RNrUQKq1ZiCHZPajcwX6Y098NnaPhxlPAMrDrwF0bxGJ6LU2V8kgwdxTHpOsFzmd4Fulq7SakcAm8TkfHdz3SXwzgNWQ==";
+  }
+}

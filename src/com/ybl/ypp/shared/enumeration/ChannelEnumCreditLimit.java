@@ -1,0 +1,5 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum ChannelEnumCreditLimit {
+	MF_PORTFOLIO_REQUEST,MF_FETCH_PORTFOLIO,MF_CREDIT_LIMIT,MF_LIEN_SUBMIT,MF_LIEN_VALIDATE,MF_LIEN_CONSENT,MF_LIEN_STATUS
+}

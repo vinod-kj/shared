@@ -1,0 +1,10 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The TptPublicKeyStorePurposeEnum enumeration.
+ */
+public enum TptPublicKeyStorePurposeEnum {
+    SDK_PUBLIC_KEY, MS_PUBLIC_KEY,UIDIA_PUBLIC_KEY, MS_PUBLIC_KEY_ONBOARDING, CC_PUBLIC_KEY, CC_MPIN_PUBLIC_KEY, DEBIT_CARD_PUBLIC_KEY, CC_PAYMENT, CC_EMI_MPIN_PUBLIC_CERTIFICATE, CHECK_LRS_PUBLIC_CERTIFICATE,
+    WORKAPPS_PUBLIC_CERTIFICATE
+    
+}

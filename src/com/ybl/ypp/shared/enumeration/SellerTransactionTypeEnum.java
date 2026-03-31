@@ -1,0 +1,9 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The TransactionTypeEnum enumeration.
+ */
+public enum SellerTransactionTypeEnum {
+    COLLECTION, DISPUTE_RECOVERY, DISPUTE_REFUND, SELLER_SETTLEMENT_REFUND,SOUNDBOX_SETUP_FEE,SOUNDBOX_SETUP_FEE_REFUND, SOUNDBOX_MONTHLY_FEE,
+    PARTNER_FEE,COLLECTION_REFUND, COLLECTION_REFUND_REVERSAL
+}

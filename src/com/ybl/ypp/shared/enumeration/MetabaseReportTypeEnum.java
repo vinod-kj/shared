@@ -1,0 +1,14 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum MetabaseReportTypeEnum {
+    YPP_REPORT,
+    GIFTCARD_REPORT,
+    KYC_REPORT,
+    UPI_REPORT,
+    OPERATIONS_REPORT,
+    PARTNER_REPORT,
+    PA_REPORT,
+    GOVERNANCE_REPORT,
+    POBO_REPORT,
+    PD_REPORT, YP_BIZ_REPORT, AML_REPORT,DB_OPERATIONS_REPORT,TC_REPORT, CLUPI_REPORT,CBDC_REPORT;
+}

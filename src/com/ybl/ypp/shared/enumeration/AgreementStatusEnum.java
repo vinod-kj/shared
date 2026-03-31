@@ -1,0 +1,8 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The AgreementStatusEnum enumeration.
+ */
+public enum AgreementStatusEnum {
+    FINAL_TEMPLATE_PENDING, FINAL_TEMPLATE_SUCCESS, ESTAMPING_IN_PROGRESS, ESTAMP_SUCCESS, OTP_UPDATED, FINAL_TEMPLATE_FAIL, ESTAMP_FAILED, ESTAMP_TIMEOUT, ESTAMP_IN_PROGRESS, ESTAMPING_FAILED
+}

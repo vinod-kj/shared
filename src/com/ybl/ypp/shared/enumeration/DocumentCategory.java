@@ -1,0 +1,8 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The DocumentCategory enumeration.
+ */
+public enum DocumentCategory {
+    ENTITY_PROOFS, TAX_RETURNS, BALANCE_SHEETS, TRANSACTION_LEDGER, AGREEMENT, ANNEXURE, ONBOARDING_FORM, OTHERS, OFFER_LETTER, COMMERCIALS, GST_CERTIFICATE, TDS_CERTIFICATE, KYC_DOCUMENT
+}

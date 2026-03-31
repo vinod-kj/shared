@@ -1,0 +1,10 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The DynamicUrlPurposeEnum enumeration.
+ */
+public enum DynamicUrlPurposeEnum {
+
+    PS_WELCOME_LETTER, CASA_AOF, PM_WELCOME_LETTER, VOUCHER_QR, PS_OPT_OUT, PASSWORD_OTP, RESEND_OTP, YPHUB_RESEND_OTP, YPHUB_USER, YP_HUB_LOGIN_OTP,TC_AMG_APPLICATION_DTLS,CC_PAYMENT,FD_ISSUANCE, WORKAPPS_VKYC_LINK,CA_ISSUANCE,SA_ISSUANCE;
+
+}

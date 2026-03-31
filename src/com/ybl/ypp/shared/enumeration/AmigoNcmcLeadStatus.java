@@ -1,0 +1,8 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The AmigoNcmcLeadStatus enumeration.
+ */
+public enum AmigoNcmcLeadStatus {
+    CUSTOMER_REGISTERED, PAYMENT_RECEIVED, PAYMENT_FAILED, CARD_ACTIVATED, PAYMENT_IN_PROCESS, CARD_REPLACED, NCMC_ISSUANCE_FAILED, PPI_LOADED,PPI_LOAD_FAIL,CUSTOMER_VERIFIED,RELOAD_FAIL
+}

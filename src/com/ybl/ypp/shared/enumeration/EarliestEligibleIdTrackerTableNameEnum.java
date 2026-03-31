@@ -1,0 +1,5 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum EarliestEligibleIdTrackerTableNameEnum {
+	seller_settlement_records,limit_recon_transactions,partner_transactions,dynamic_vpa_inward_req_auth,ppi_transactions
+}

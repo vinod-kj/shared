@@ -1,0 +1,8 @@
+package com.ybl.ypp.shared.enumeration;
+
+/**
+ * The DisputeStatusEnum enumeration.
+ */
+public enum DisputeStatusEnum {
+    RAISED, RESOLVED,SELLER_REJECT_REQUEST,SELLER_REJECTED,AUTO_REJECT_AND_HOLD,SELLER_ACCEPTED,AUTO_ACCEPTED,AUTO_RESOLVED,FORCE_RESOLVED,AUTO_RESOLVED_AGAINST_PREARB,AUTO_REJECTED
+}

@@ -1,0 +1,6 @@
+package com.ybl.ypp.shared.enumeration;
+
+public enum SellerSuspensionReasonEnum {
+	SELLER_DISCONTINUED, HIGH_RISK_REGULATOR, HIGH_RISK_INTERNAL, DUE_DILIGENCE_INCOMPLETE, INTERNAL_SUSPENSION,DUPLICATE_SELLER
+
+}
